@@ -29,10 +29,10 @@ derivative of time with respect to radix, written as dt/dr (notated here as ṙ)
 Its duration is made up of a number of precise, atomic durations. For example, t could be the 
 length of a planet's full rotation (i.e., one day), or more generally, the maximum time interval 
 represented by the clock. As a continuous interval, t corresponds to the full sweep of a clock 
-hand around a dial, and varies as r changes. <br/>
+hand around a dial, and varies as ṙ changes. <br/>
 &nbsp; &nbsp; &nbsp; &nbsp; **r** represents the radix — that is, the (potentially non-integer) base used for the clock's 
-primary tick. For instance, r could be 24 for a standard Earth day clock, or a value such as 
-24.62 for a clock representing a different celestial body's rotation. As an analog quantity, r 
+primary tick. For instance, ṙ could be 24 for a standard Earth day clock, or a value such as 
+24.62 for a clock representing a different celestial body's rotation. As an analog quantity, ṙ 
 captures how the continuous rotation is partitioned into divisions, much like the tick marks on 
 an analog clock face. <br/>
 &nbsp; &nbsp; &nbsp; &nbsp; The derivative dt/dr therefore describes how the duration of a primary tick changes as the 
